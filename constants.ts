@@ -1,0 +1,112 @@
+import { ToolInfo } from '../types';
+
+export const MAX_FILE_SIZE = 100 * 1024 * 1024; // 100MB
+
+export const TOOLS: ToolInfo[] = [
+  {
+    id: 'merge',
+    name: 'Merge PDF',
+    description: 'Combine multiple PDFs into one document',
+    icon: '📎',
+    path: '/merge',
+    category: 'combine',
+  },
+  {
+    id: 'split',
+    name: 'Split PDF',
+    description: 'Split PDF by page ranges or into separate pages',
+    icon: '✂️',
+    path: '/split',
+    category: 'split',
+  },
+  {
+    id: 'rotate',
+    name: 'Rotate PDF',
+    description: 'Rotate PDF pages clockwise or counter-clockwise',
+    icon: '🔄',
+    path: '/rotate',
+    category: 'edit',
+  },
+  {
+    id: 'delete-pages',
+    name: 'Delete Pages',
+    description: 'Remove unwanted pages from your PDF',
+    icon: '🗑️',
+    path: '/delete-pages',
+    category: 'edit',
+  },
+  {
+    id: 'extract-pages',
+    name: 'Extract Pages',
+    description: 'Extract specific pages into a new PDF',
+    icon: '📄',
+    path: '/extract-pages',
+    category: 'edit',
+  },
+  {
+    id: 'reorder',
+    name: 'Reorder Pages',
+    description: 'Rearrange pages in your PDF document',
+    icon: '📑',
+    path: '/reorder',
+    category: 'edit',
+  },
+  {
+    id: 'jpg-to-pdf',
+    name: 'JPG to PDF',
+    description: 'Convert images to PDF document',
+    icon: '🖼️',
+    path: '/jpg-to-pdf',
+    category: 'convert',
+  },
+  {
+    id: 'pdf-to-jpg',
+    name: 'PDF to JPG',
+    description: 'Convert PDF pages to JPG images',
+    icon: '🎨',
+    path: '/pdf-to-jpg',
+    category: 'convert',
+  },
+  {
+    id: 'watermark',
+    name: 'Add Watermark',
+    description: 'Add text watermark to your PDF',
+    icon: '💧',
+    path: '/watermark',
+    category: 'edit',
+  },
+  {
+    id: 'page-numbers',
+    name: 'Add Page Numbers',
+    description: 'Add page numbering to your PDF',
+    icon: '🔢',
+    path: '/page-numbers',
+    category: 'edit',
+  },
+  {
+    id: 'protect',
+    name: 'Protect PDF',
+    description: 'Encrypt PDF with password protection',
+    icon: '🔒',
+    path: '/protect',
+    category: 'security',
+  },
+  {
+    id: 'unlock',
+    name: 'Unlock PDF',
+    description: 'Remove password from protected PDF',
+    icon: '🔓',
+    path: '/unlock',
+    category: 'security',
+  },
+  {
+    id: 'compress',
+    name: 'Compress PDF',
+    description: 'Reduce PDF file size while maintaining quality',
+    icon: '📦',
+    path: '/compress',
+    category: 'compress',
+  },
+];
+
+export const NOTIFICATION_DURATION = 4000;
